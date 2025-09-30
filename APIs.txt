@@ -1,0 +1,23 @@
+Departments APIs:-
+
+http://localhost:8080/api/departments
+
+http://localhost:8080/api/departments/1?expand=employee
+
+http://localhost:8080/api/departments/1
+
+http://localhost:8080/api/departments/1
+
+Employees APIs:-
+
+http://localhost:8080/api/employees
+
+http://localhost:8080/api/employees/1
+
+http://localhost:8080/api/employees/department/1
+
+http://localhost:8080/api/employees/1
+
+http://localhost:8080/api/employees/1/department/2
+
+http://localhost:8080/api/employees/lookup?lookup=true
